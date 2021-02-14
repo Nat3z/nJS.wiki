@@ -1,5 +1,3 @@
-# n()
-
 ## Parameters - HTML tag, id, class in Quotations
 * ex. "[mytag]", "h2", "{class}", "*"
 
