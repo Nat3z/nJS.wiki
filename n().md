@@ -1,5 +1,5 @@
 ## Parameters - HTML tag, id, class in Quotations
-* ex. "[mytag]", "h2", "{class}", "*"
+`ex. "[mytag]", "h2", "{class}", "*"`
 
 ## Returns
 * tagbased, idbased, body
